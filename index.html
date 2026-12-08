@@ -23,8 +23,34 @@
         --rd: #fb7185;
         --pu: #a78bfa;
       }
+      /* Padronização global de Scrollbars para toda a aplicação */
       * {
         box-sizing: border-box;
+        scrollbar-width: thin;
+        scrollbar-color: #29415e #081321;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #081321;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #29415e;
+        border: 2px solid #081321;
+        border-radius: 6px;
+        min-height: 26px;
+        min-width: 26px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #3b6694;
+      }
+      ::-webkit-scrollbar-thumb:active {
+        background: #38bdf8;
+      }
+      ::-webkit-scrollbar-corner {
+        background: #081321;
       }
       body {
         margin: 0;
@@ -113,31 +139,6 @@
         overflow-y: auto;
         overflow-x: hidden;
         box-sizing: border-box;
-        scrollbar-width: thin;
-        scrollbar-color: #29415e #081321;
-      }
-      .sidebar::-webkit-scrollbar {
-        width: 10px;
-        height: 10px;
-      }
-      .sidebar::-webkit-scrollbar-track {
-        background: #081321;
-        border-left: 1px solid #17283d;
-      }
-      .sidebar::-webkit-scrollbar-thumb {
-        min-height: 34px;
-        background: #29415e;
-        border: 2px solid #081321;
-        border-radius: 8px;
-      }
-      .sidebar::-webkit-scrollbar-thumb:hover {
-        background: #3b5d82;
-      }
-      .sidebar::-webkit-scrollbar-thumb:active {
-        background: #24718e;
-      }
-      .sidebar::-webkit-scrollbar-corner {
-        background: #081321;
       }
       .sidebar-resizer {
         position: absolute;
@@ -256,7 +257,7 @@
         color: #607790;
         font-size: 11px;
       }
-      .channel-head{height:34px;display:flex;align-items:center;padding:0 5px;border-bottom:1px solid var(--line);color:#7187a2;font-size:10px;text-transform:uppercase;letter-spacing:.08em}.channel-group-title{display:flex;align-items:center;gap:5px;min-height:36px;padding:0 2px;color:#dce9f7;font-size:12px;font-weight:650;white-space:nowrap}.channel-chevron{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;color:#7890aa;cursor:pointer;padding:0;transition:transform .16s ease}.channel-chevron:hover{background:#17304a;color:#67e8f9}.channel-chevron svg{display:block;pointer-events:none}.channel-chevron.collapsed{transform:rotate(-90deg)}.channel-group-label{width:46px;flex:0 0 46px;display:inline-block;white-space:nowrap;font-size:12px;font-weight:650;color:#dce9f7}.channel-count{min-width:26px;flex:0 0 auto;padding:2px 6px;border-radius:10px;background:#17304a;color:#9bb0c8;font-size:10px;font-weight:600;text-align:center;box-sizing:border-box}.channel-visibility{margin-left:auto;display:flex;gap:1.5px;align-items:center;flex-shrink:0}.eye-button{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:0;border-radius:5px;background:transparent;color:#7890aa;cursor:pointer;padding:0;flex-shrink:0}.eye-button svg{display:block;pointer-events:none}.eye-button:hover{background:#17304a;color:#67e8f9}.eye-button-spacer{width:24px;height:24px;flex:0 0 24px;pointer-events:none;flex-shrink:0}.channel-list-wrap.collapsed{display:none}.channel-list-wrap{padding-bottom:2px}.record-block{padding:0 5px 9px}.digital-toolbar{display:flex;align-items:center;justify-content:space-between;margin:10px 2px 6px;color:#8196ae}.digital-chartbox{height:auto;min-height:0;max-height:none;resize:none;background:#06101c;border:1px solid var(--line);border-radius:10px;position:relative;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin}.digital-chartbox::-webkit-scrollbar{width:6px}.digital-chartbox::-webkit-scrollbar-track{background:#06101c}.digital-chartbox::-webkit-scrollbar-thumb{background:#244263;border-radius:3px}.digital-chartbox::-webkit-scrollbar-thumb:hover{background:#38bdf8}.digital-empty{position:absolute;inset:0;display:none;place-items:center;color:#607790;pointer-events:none}
+      .channel-head{height:34px;display:flex;align-items:center;padding:0 5px;border-bottom:1px solid var(--line);color:#7187a2;font-size:10px;text-transform:uppercase;letter-spacing:.08em}.channel-group-title{display:flex;align-items:center;gap:5px;min-height:36px;padding:0 2px;color:#dce9f7;font-size:12px;font-weight:650;white-space:nowrap}.channel-chevron{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;color:#7890aa;cursor:pointer;padding:0;transition:transform .16s ease}.channel-chevron:hover{background:#17304a;color:#67e8f9}.channel-chevron svg{display:block;pointer-events:none}.channel-chevron.collapsed{transform:rotate(-90deg)}.channel-group-label{width:46px;flex:0 0 46px;display:inline-block;white-space:nowrap;font-size:12px;font-weight:650;color:#dce9f7}.channel-count{min-width:26px;flex:0 0 auto;padding:2px 6px;border-radius:10px;background:#17304a;color:#9bb0c8;font-size:10px;font-weight:600;text-align:center;box-sizing:border-box}.channel-visibility{margin-left:auto;display:flex;gap:1.5px;align-items:center;flex-shrink:0}.eye-button{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:0;border-radius:5px;background:transparent;color:#7890aa;cursor:pointer;padding:0;flex-shrink:0}.eye-button svg{display:block;pointer-events:none}.eye-button:hover{background:#17304a;color:#67e8f9}.eye-button-spacer{width:24px;height:24px;flex:0 0 24px;pointer-events:none;flex-shrink:0}.channel-list-wrap.collapsed{display:none}.channel-list-wrap{padding-bottom:2px}.record-block{padding:0 5px 9px}.digital-toolbar{display:flex;align-items:center;justify-content:space-between;margin:10px 2px 6px;color:#8196ae}.digital-chartbox{height:auto;min-height:0;max-height:none;resize:none;background:#06101c;border:1px solid var(--line);border-radius:10px;position:relative;overflow-y:auto;overflow-x:hidden}.digital-empty{position:absolute;inset:0;display:none;place-items:center;color:#607790;pointer-events:none}
       .main {
         min-width: 0;
         min-height: 0;
@@ -279,7 +280,9 @@
         min-width: 0;
       }
       .tabs::-webkit-scrollbar {
-        display: none;
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
       }
       .tab {
         height: 100%;
@@ -314,27 +317,9 @@
         overflow-x: hidden;
         padding: 12px;
         box-sizing: border-box;
-        scrollbar-width: thin;
-        scrollbar-color: #29415e #081321;
       }
       .view.on {
         display: block;
-      }
-      .view::-webkit-scrollbar {
-        width: 10px;
-        height: 10px;
-      }
-      .view::-webkit-scrollbar-track {
-        background: #081321;
-      }
-      .view::-webkit-scrollbar-thumb {
-        min-height: 32px;
-        background: #29415e;
-        border-radius: 6px;
-        border: 2px solid #081321;
-      }
-      .view::-webkit-scrollbar-thumb:hover {
-        background: #3b5d82;
       }
       .toolbar {
         display: flex;
@@ -384,9 +369,7 @@
       .floating-curve-drag-badge{position:fixed;pointer-events:none;z-index:100000;display:none;align-items:center;gap:7px;padding:4px 12px;background:#071322;border:1.5px solid #38bdf8;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,0.75),0 0 14px rgba(56,189,248,0.35);font-size:11.5px;font-weight:700;color:#f1f5f9;user-select:none}
       .wave-pane.curve-drop-active,.side-pane.curve-drop-active{outline:2px dashed #38bdf8 !important;outline-offset:-2px !important;background:rgba(56,189,248,0.08) !important;box-shadow:inset 0 0 18px rgba(56,189,248,0.16) !important}
       .wave-pane.curve-drop-same,.side-pane.curve-drop-same{outline:1.5px dashed #64748b !important;outline-offset:-2px !important;background:rgba(100,116,139,0.04) !important}
-      .curve-moved-toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:#081a30;border:1px solid #38bdf8;color:#e0f2fe;font-size:12px;font-weight:600;padding:6px 16px;border-radius:20px;box-shadow:0 4px 16px rgba(0,0,0,0.6);opacity:0;pointer-events:none;z-index:999999;transition:all .25s cubic-bezier(0.16,1,0.3,1)}
-      .curve-moved-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-      .chartbox {
+       .chartbox {
         height: var(--analog-height);
         min-height: 180px;
         max-height: 78vh;
@@ -446,7 +429,7 @@
         white-space: nowrap;
         scrollbar-width: none;
       }
-      .status::-webkit-scrollbar { display: none; }
+      .status::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
       .status b {
         color: #dce9f7;
         font-weight: 600;
@@ -1023,7 +1006,7 @@
         min-width: 0;
         padding: 0 6px;
       }
-      .meta-strip::-webkit-scrollbar { display: none; }
+      .meta-strip::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
       .meta-chip {
         display: inline-flex;
         align-items: center;
@@ -1449,22 +1432,6 @@
         width: 320px;
         max-width: 90vw;
         color: #e2e8f0;
-        scrollbar-width: thin;
-        scrollbar-color: #29415e #081321;
-      }
-      .pane-channel-picker::-webkit-scrollbar {
-        width: 6px;
-      }
-      .pane-channel-picker::-webkit-scrollbar-track {
-        background: #081321;
-        border-radius: 4px;
-      }
-      .pane-channel-picker::-webkit-scrollbar-thumb {
-        background: #29415e;
-        border-radius: 4px;
-      }
-      .pane-channel-picker::-webkit-scrollbar-thumb:hover {
-        background: #38bdf8;
       }
       .pane-channel-picker.show { display: block; }
       .pane-picker-head {
@@ -1501,22 +1468,6 @@
         flex-direction: column;
         gap: 2px;
         padding-right: 4px;
-        scrollbar-width: thin;
-        scrollbar-color: #29415e #081321;
-      }
-      .pane-picker-list::-webkit-scrollbar {
-        width: 6px;
-      }
-      .pane-picker-list::-webkit-scrollbar-track {
-        background: #081321;
-        border-radius: 4px;
-      }
-      .pane-picker-list::-webkit-scrollbar-thumb {
-        background: #29415e;
-        border-radius: 4px;
-      }
-      .pane-picker-list::-webkit-scrollbar-thumb:hover {
-        background: #38bdf8;
       }
       .pane-picker-item {
         display: flex;
@@ -1584,22 +1535,25 @@
         border-radius: 8px;
         padding: 12px;
         box-shadow: 0 16px 40px rgba(0,0,0,0.85);
-        width: 290px;
+        width: 230px;
         color: #e2e8f0;
       }
       .split-modal.show { display: block; }
       .split-type-opt {
         display: flex;
         align-items: center;
-        gap: 9px;
-        padding: 8px 10px;
+        gap: 10px;
+        padding: 9px 12px;
         border-radius: 6px;
         cursor: pointer;
         background: #0f1c2e;
         border: 1px solid #1e334e;
         margin-bottom: 6px;
-        font-size: 11.5px;
+        font-size: 12px;
         transition: all .15s;
+      }
+      .split-type-opt:last-child {
+        margin-bottom: 0;
       }
       .split-type-opt:hover {
         background: #172d47;
@@ -1609,11 +1563,8 @@
       .split-type-opt b {
         color: #f8fafc;
         display: block;
-        font-size: 12px;
-      }
-      .split-type-opt small {
-        color: #7890aa;
-        font-size: 10px;
+        font-size: 12.5px;
+        font-weight: 600;
       }
 
       /* Painel de Fasores Embutido na Oscilografia */
@@ -3313,31 +3264,15 @@
           <div style="font-size:11px;color:#94a3b8;margin-bottom:8px">Selecione o tipo do novo gráfico:</div>
           <div class="split-type-opt" data-type="analog">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M2 12h3l3-8 4 16 3-8h7"></path></svg>
-            <div>
-              <b>Novo Painel Analógico</b>
-              <small>Crie um gráfico analógico independente</small>
-            </div>
-          </div>
-          <div class="split-type-opt" data-type="phasor">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#a78bfa" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 12l5-5M12 12v-6"></path></svg>
-            <div>
-              <b>Painel de Fasores</b>
-              <small>Diagrama fasorial sincronizado com os cursores</small>
-            </div>
-          </div>
-          <div class="split-type-opt" data-type="calculated">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#34d399" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M7 8h10M7 12h10M7 16h6"></path></svg>
-            <div>
-              <b>Painel de Canais Calculados</b>
-              <small>Exibir sinais matemáticos / diferenciais</small>
-            </div>
+            <b>Analógico</b>
           </div>
           <div class="split-type-opt" data-type="digital">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fb923c" stroke-width="2"><path d="M3 17h4v-10h4v10h4v-10h4v10h2"></path></svg>
-            <div>
-              <b>Painel de Canais Digitais</b>
-              <small>Estados lógicos (0 e 1) de trip e proteção</small>
-            </div>
+            <b>Digital</b>
+          </div>
+          <div class="split-type-opt" data-type="phasor">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#a78bfa" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 12l5-5M12 12v-6"></path></svg>
+            <b>Fasores</b>
           </div>
         </div>
 
@@ -11798,8 +11733,6 @@
           state.analogPanelInitialized.add(dragData.sourcePane);
           state.analogPanelInitialized.add(targetKey);
           drawSideBySide();
-          let actionLabel = isCopy ? "copiado para" : "movido para";
-          showCurveMovedToast(`Canal "${dragData.channelName}" ${actionLabel} ${getPaneDisplayName(targetKey)}`);
         } else {
           if (targetKey === "phasor") {
             if (!state.selectedEmbeddedPhasorChannels) state.selectedEmbeddedPhasorChannels = new Set();
@@ -11811,7 +11744,6 @@
               drawWave();
             }
             drawEmbeddedPhasor();
-            showCurveMovedToast(`Canal "${dragData.channelName}" adicionado ao Diagrama Fasorial`);
             return;
           }
           let srcSet = getPanelAnalogChannels(dragData.sourcePane);
@@ -11828,23 +11760,11 @@
           applyWaveLayout();
           drawWave();
           if (state.waveformView === "side") drawSideBySide();
-          let actionLabel = isCopy ? "copiado para" : "movido para";
-          showCurveMovedToast(`Canal "${dragData.channelName}" ${actionLabel} ${getPaneDisplayName(targetKey)}`);
         }
       }
 
       function showCurveMovedToast(message) {
-        let toast = document.getElementById("curveMovedToast");
-        if (!toast) {
-          toast = document.createElement("div");
-          toast.id = "curveMovedToast";
-          toast.className = "curve-moved-toast";
-          document.body.appendChild(toast);
-        }
-        toast.textContent = message;
-        toast.classList.add("show");
-        clearTimeout(showCurveMovedToast.timer);
-        showCurveMovedToast.timer = setTimeout(() => toast.classList.remove("show"), 2400);
+        // Balão desativado a pedido do usuário
       }
 
       window.addEventListener("mousemove", e => {
@@ -12401,30 +12321,47 @@
         }
       }
 
+      function getRowPanes(row) {
+        if (!row) return [];
+        if (Array.isArray(row.panes)) return row.panes;
+        if (row.dir === "horizontal") {
+          let p = [];
+          if (row.pane1) p.push(row.pane1);
+          if (row.pane2) p.push(row.pane2);
+          row.panes = p;
+          return p;
+        }
+        if (row.pane) {
+          row.panes = [row.pane];
+          return row.panes;
+        }
+        row.panes = [];
+        return row.panes;
+      }
+
       const waveLayout = {
         rows: [
-          { id: "row_current", dir: "single", pane: "current", fraction: 0.35 },
-          { id: "row_voltage", dir: "single", pane: "voltage", fraction: 0.35 },
-          { id: "row_analog3", dir: "single", pane: "analog3", fraction: 0.25 },
-          { id: "row_phasor", dir: "single", pane: "phasor", fraction: 0.25 },
-          { id: "row_calculated", dir: "single", pane: "calculated", fraction: 0.22 },
-          { id: "row_digital", dir: "single", pane: "digital", fraction: 0.16 }
+          { id: "row_current", fraction: 0.35, panes: ["current"] },
+          { id: "row_voltage", fraction: 0.35, panes: ["voltage"] },
+          { id: "row_analog3", fraction: 0.25, panes: ["analog3"] },
+          { id: "row_phasor", fraction: 0.25, panes: ["phasor"] },
+          { id: "row_calculated", fraction: 0.22, panes: ["calculated"] },
+          { id: "row_digital", fraction: 0.16, panes: ["digital"] }
         ],
         fractions: [0.32, 0.32, 0.25, 0.25, 0.22, 0.16],
-        minPx: 75
+        minPx: 40
       };
 
       function ensureActivePanesInLayout() {
         if (!state.activePanes) state.activePanes = new Set(["current", "voltage"]);
         for (let key of state.activePanes) {
           if (!isPaneActive(key)) continue;
-          let exists = waveLayout.rows.some(r => r.pane === key || r.pane1 === key || r.pane2 === key);
+          let exists = waveLayout.rows.some(r => getRowPanes(r).includes(key));
           if (!exists) {
             waveLayout.rows.push({
               id: "row_" + key + "_" + Date.now(),
-              dir: "single",
-              pane: key,
-              fraction: key === "digital" ? 0.16 : 0.28
+              fraction: key === "digital" ? 0.16 : 0.28,
+              panes: [key]
             });
           }
         }
@@ -12440,16 +12377,9 @@
         // Determinar linhas ativas
         let visRows = [];
         for (let r of waveLayout.rows) {
-          if (r.dir === "horizontal") {
-            let a1 = isPaneActive(r.pane1);
-            let a2 = isPaneActive(r.pane2);
-            if (a1 || a2) {
-              visRows.push(r);
-            }
-          } else {
-            if (isPaneActive(r.pane)) {
-              visRows.push(r);
-            }
+          let activeInRow = getRowPanes(r).filter(p => isPaneActive(p));
+          if (activeInRow.length > 0) {
+            visRows.push(r);
           }
         }
 
@@ -12481,10 +12411,6 @@
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 12l5-5M12 12v-6"></path></svg>
                 + Painel de Fasores
               </button>
-              <button type="button" class="empty-wave-btn" id="btnAddCalculatedPaneEmpty">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M7 8h10M7 12h10M7 16h6"></path></svg>
-                + Painel Calculado
-              </button>
               <button type="button" class="empty-wave-btn" id="btnAddDigitalPaneEmpty">
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l2.2-5 4.1 10 2.2-5H21"></path></svg>
                 + Painel Digital
@@ -12509,42 +12435,45 @@
 
           document.getElementById("btnAddAnalogPaneEmpty")?.addEventListener("click", () => addEmptyWavePane("current"));
           document.getElementById("btnAddPhasorPaneEmpty")?.addEventListener("click", () => addEmptyWavePane("phasor"));
-          document.getElementById("btnAddCalculatedPaneEmpty")?.addEventListener("click", () => addEmptyWavePane("calculated"));
           document.getElementById("btnAddDigitalPaneEmpty")?.addEventListener("click", () => addEmptyWavePane("digital"));
           return;
         }
 
         visRows.forEach((row, idx) => {
+          let activeInRow = getRowPanes(row).filter(p => isPaneActive(p));
           let rowEl;
-          if (row.dir === "horizontal" && isPaneActive(row.pane1) && isPaneActive(row.pane2)) {
+
+          if (activeInRow.length > 1) {
             rowEl = document.createElement("div");
             rowEl.className = "split-col-container";
             rowEl.dataset.rowId = row.id || ("row_h_" + idx);
 
-            let el1 = getPaneElement(row.pane1);
-            let el2 = getPaneElement(row.pane2);
-            let colSplitter = document.createElement("div");
-            colSplitter.className = "split-col-splitter";
-            colSplitter.title = "Arraste para redimensionar colunas (horizontal)";
-
-            let ratio = typeof row.colRatio === "number" ? row.colRatio : 0.5;
-            if (el1) {
-              el1.style.display = "grid";
-              el1.style.flex = `${ratio} 1 0px`;
-              rowEl.appendChild(el1);
-              mountedPaneKeys.add(row.pane1);
+            let fracs = row.colFractions;
+            if (!fracs || fracs.length !== activeInRow.length) {
+              fracs = activeInRow.map(() => 1);
+              row.colFractions = fracs;
             }
-            rowEl.appendChild(colSplitter);
-            if (el2) {
-              el2.style.display = "grid";
-              el2.style.flex = `${1 - ratio} 1 0px`;
-              rowEl.appendChild(el2);
-              mountedPaneKeys.add(row.pane2);
-            }
+            let totalColFrac = Math.max(0.001, fracs.reduce((a, b) => a + b, 0));
 
-            bindColSplitter(colSplitter, row, el1, el2);
-          } else {
-            let pKey = row.dir === "single" ? row.pane : (isPaneActive(row.pane1) ? row.pane1 : row.pane2);
+            activeInRow.forEach((pKey, cIdx) => {
+              let el = getPaneElement(pKey);
+              if (el) {
+                el.style.display = "grid";
+                let cFrac = fracs[cIdx] / totalColFrac;
+                el.style.flex = `${cFrac} 1 0px`;
+                rowEl.appendChild(el);
+                mountedPaneKeys.add(pKey);
+              }
+              if (cIdx < activeInRow.length - 1) {
+                let colSplitter = document.createElement("div");
+                colSplitter.className = "split-col-splitter";
+                colSplitter.title = "Arraste para redimensionar colunas (horizontal)";
+                rowEl.appendChild(colSplitter);
+                bindMultiColSplitter(colSplitter, row, cIdx);
+              }
+            });
+          } else if (activeInRow.length === 1) {
+            let pKey = activeInRow[0];
             let el = getPaneElement(pKey);
             if (el) {
               el.style.display = "grid";
@@ -12582,8 +12511,9 @@
         let totalFrac = Math.max(0.001, visRows.reduce((sum, r) => sum + (r.fraction || 0.25), 0));
         let parts = [];
         visRows.forEach((r, idx) => {
-          let hasPhasor = (r.pane === "phasor") || (r.dir === "horizontal" && (r.pane1 === "phasor" || r.pane2 === "phasor"));
-          let minH = hasPhasor ? 110 : waveLayout.minPx;
+          let pList = getRowPanes(r);
+          let hasPhasor = pList.includes("phasor");
+          let minH = hasPhasor ? 100 : (waveLayout.minPx || 40);
           let frac = (r.fraction || 0.25) / totalFrac;
           parts.push(`minmax(${minH}px, ${frac}fr)`);
           if (idx < visRows.length - 1) {
@@ -12593,7 +12523,8 @@
         waveStack.style.gridTemplateRows = parts.length ? parts.join(" ") : "1fr";
 
         requestAnimationFrame(() => {
-          if (isPaneActive("current") || isPaneActive("voltage") || isPaneActive("analog3") || isPaneActive("calculated")) {
+          let activeAnalogs = getActiveAnalogPanes();
+          if (activeAnalogs.length || isPaneActive("calculated")) {
             drawWave();
           }
           if (isPaneActive("phasor")) {
@@ -12620,7 +12551,7 @@
           function move(ev) {
             let deltaPixels = ev.clientY - startY;
             let deltaFrac = (deltaPixels / usableH) * totalFrac;
-            let minFrac = (waveLayout.minPx / usableH) * totalFrac;
+            let minFrac = ((waveLayout.minPx || 40) / usableH) * totalFrac;
             let nextA = startFracA + deltaFrac;
             let nextB = startFracB - deltaFrac;
             if (nextA < minFrac) { nextB -= (minFrac - nextA); nextA = minFrac; }
@@ -12639,26 +12570,46 @@
         });
       }
 
-      function bindColSplitter(splitter, row, pane1, pane2) {
+      function bindMultiColSplitter(splitter, row, leftColIdx) {
         if (!splitter) return;
         splitter.addEventListener("mousedown", (e) => {
           e.preventDefault();
           splitter.classList.add("dragging");
           let container = splitter.parentElement;
+          if (!container) return;
           let rect = container.getBoundingClientRect();
-          let totalW = Math.max(100, rect.width - 8);
+          let totalW = Math.max(100, rect.width);
+          let fracs = row.colFractions;
+          let activeInRow = getRowPanes(row).filter(p => isPaneActive(p));
+          if (!fracs || fracs.length !== activeInRow.length) {
+            fracs = activeInRow.map(() => 1);
+            row.colFractions = fracs;
+          }
+          let startX = e.clientX;
+          let fA = fracs[leftColIdx];
+          let fB = fracs[leftColIdx + 1];
+          let sumAB = fA + fB;
+          let totalFrac = fracs.reduce((a, b) => a + b, 0);
+          let pxPerFrac = totalW / totalFrac;
 
           function move(ev) {
-            let offset = ev.clientX - rect.left;
-            let ratio = Math.max(0.15, Math.min(0.85, offset / totalW));
-            row.colRatio = ratio;
-            if (pane1) pane1.style.flex = `${ratio} 1 0px`;
-            if (pane2) pane2.style.flex = `${1 - ratio} 1 0px`;
+            let dx = ev.clientX - startX;
+            let dFrac = dx / pxPerFrac;
+            let newFA = Math.max(0.12 * sumAB, Math.min(0.88 * sumAB, fA + dFrac));
+            let newFB = sumAB - newFA;
+            fracs[leftColIdx] = newFA;
+            fracs[leftColIdx + 1] = newFB;
+
+            let children = Array.from(container.children).filter(c => c.classList.contains("wave-pane"));
+            if (children[leftColIdx]) children[leftColIdx].style.flex = `${newFA / totalFrac} 1 0px`;
+            if (children[leftColIdx + 1]) children[leftColIdx + 1].style.flex = `${newFB / totalFrac} 1 0px`;
+
             invalidateAllCanvasDims();
             drawWave();
             if (state.showEmbeddedPhasor) drawEmbeddedPhasor();
             if (state.selectedDigital?.size) drawDigital();
           }
+
           function up() {
             splitter.classList.remove("dragging");
             window.removeEventListener("mousemove", move);
@@ -12668,6 +12619,7 @@
             if (state.showEmbeddedPhasor) drawEmbeddedPhasor();
             if (state.selectedDigital?.size) drawDigital();
           }
+
           window.addEventListener("mousemove", move);
           window.addEventListener("mouseup", up);
         });
@@ -15010,53 +14962,60 @@
       function splitPane(srcPaneKey, targetPaneKey, direction) {
         if (!srcPaneKey || !targetPaneKey || srcPaneKey === targetPaneKey) return;
 
-        // 1. Remove targetPaneKey de qualquer linha existente para evitar duplicatas
+        // 1. Remove targetPaneKey de qualquer linha existente para evitar duplicatas (se for painel único como phasor ou digital)
         for (let i = waveLayout.rows.length - 1; i >= 0; i--) {
           let r = waveLayout.rows[i];
-          if (r.pane === targetPaneKey) {
-            waveLayout.rows.splice(i, 1);
-          } else if (r.dir === "horizontal" && (r.pane1 === targetPaneKey || r.pane2 === targetPaneKey)) {
-            let remaining = (r.pane1 === targetPaneKey) ? r.pane2 : r.pane1;
-            r.dir = "single";
-            r.pane = remaining;
-            delete r.pane1;
-            delete r.pane2;
-            delete r.colRatio;
+          let pList = getRowPanes(r);
+          let pIdx = pList.indexOf(targetPaneKey);
+          if (pIdx !== -1) {
+            pList.splice(pIdx, 1);
+            if (r.colFractions) r.colFractions.splice(pIdx, 1);
+            if (pList.length === 0) {
+              waveLayout.rows.splice(i, 1);
+            }
           }
         }
 
-        // 2. Localizar linha que contém srcPaneKey
-        let srcRowIdx = waveLayout.rows.findIndex(r => r.pane === srcPaneKey || r.pane1 === srcPaneKey || r.pane2 === srcPaneKey);
-        if (srcRowIdx === -1) {
-          waveLayout.rows.push({ id: "row_" + srcPaneKey, dir: "single", pane: srcPaneKey, fraction: 0.35 });
-          srcRowIdx = waveLayout.rows.length - 1;
+        // 2. Localizar linha e índice de coluna que contém srcPaneKey
+        let srcRowIdx = -1;
+        let srcColIdx = -1;
+        for (let i = 0; i < waveLayout.rows.length; i++) {
+          let pList = getRowPanes(waveLayout.rows[i]);
+          let idx = pList.indexOf(srcPaneKey);
+          if (idx !== -1) {
+            srcRowIdx = i;
+            srcColIdx = idx;
+            break;
+          }
         }
+
+        if (srcRowIdx === -1) {
+          waveLayout.rows.push({
+            id: "row_" + srcPaneKey,
+            fraction: 0.35,
+            panes: [srcPaneKey]
+          });
+          srcRowIdx = waveLayout.rows.length - 1;
+          srcColIdx = 0;
+        }
+
         let srcRow = waveLayout.rows[srcRowIdx];
+        let pList = getRowPanes(srcRow);
 
         // 3. Aplicar divisão de acordo com a direção escolhida
         if (direction === "horizontal") {
-          if (srcRow.dir === "single") {
-            srcRow.dir = "horizontal";
-            srcRow.pane1 = srcPaneKey;
-            srcRow.pane2 = targetPaneKey;
-            srcRow.colRatio = 0.5;
-          } else {
-            if (srcRow.pane1 === srcPaneKey) {
-              srcRow.pane2 = targetPaneKey;
-            } else {
-              srcRow.pane1 = targetPaneKey;
-            }
-            srcRow.colRatio = 0.5;
-          }
+          // Divisão Horizontal: O novo gráfico é sempre inserido imediatamente à DIREITA do gráfico de origem
+          pList.splice(srcColIdx + 1, 0, targetPaneKey);
+          srcRow.panes = pList;
+          srcRow.colFractions = pList.map(() => 1);
         } else {
-          // Divisão Vertical: divide a fração da linha original exatamente pela metade
+          // Divisão Vertical: O novo gráfico é sempre inserido em uma nova linha imediatamente ABAIXO da linha de origem
           let curFrac = srcRow.fraction || 0.35;
           srcRow.fraction = curFrac / 2;
           let newRow = {
             id: "row_" + targetPaneKey + "_" + Date.now(),
-            dir: "single",
-            pane: targetPaneKey,
             fraction: curFrac / 2,
+            panes: [targetPaneKey],
             splitFrom: srcPaneKey
           };
           waveLayout.rows.splice(srcRowIdx + 1, 0, newRow);
@@ -15086,7 +15045,7 @@
             document.querySelectorAll(".digitalCheck").forEach(x => x.checked = state.selectedDigital.has(x.dataset.k));
           }
         } else {
-          if (targetPaneKey.startsWith("analog")) {
+          if (typeof targetPaneKey === "string" && (targetPaneKey.startsWith("analog") || targetPaneKey === "current" || targetPaneKey === "voltage")) {
             getOrCreateAnalogPane(targetPaneKey);
           }
         }
@@ -15099,8 +15058,8 @@
         state.activePanes.delete(paneKey);
 
         // 1. Desativar estado
-        if (paneKey === "analog3") {
-          state.showAnalog3 = false;
+        if (paneKey === "analog3" || (typeof paneKey === "string" && paneKey.startsWith("analog"))) {
+          if (paneKey === "analog3") state.showAnalog3 = false;
         } else if (paneKey === "phasor") {
           state.showEmbeddedPhasor = false;
         } else if (paneKey === "calculated") {
@@ -15110,30 +15069,28 @@
           document.querySelectorAll(".digitalCheck").forEach(x => x.checked = false);
         }
 
-        // 2. Remover ou mesclar na estrutura de layout
+        // 2. Remover da estrutura de layout
         for (let i = 0; i < waveLayout.rows.length; i++) {
           let r = waveLayout.rows[i];
-          if (r.dir === "horizontal" && (r.pane1 === paneKey || r.pane2 === paneKey)) {
-            let remaining = (r.pane1 === paneKey) ? r.pane2 : r.pane1;
-            r.dir = "single";
-            r.pane = remaining;
-            delete r.pane1;
-            delete r.pane2;
-            delete r.colRatio;
-            break;
-          } else if (r.dir === "single" && r.pane === paneKey) {
-            let closedFrac = r.fraction || 0.25;
-            let targetRow = null;
-            if (r.splitFrom) {
-              targetRow = waveLayout.rows.find(x => x.pane === r.splitFrom || x.pane1 === r.splitFrom);
+          let pList = getRowPanes(r);
+          let pIdx = pList.indexOf(paneKey);
+          if (pIdx !== -1) {
+            pList.splice(pIdx, 1);
+            if (r.colFractions) r.colFractions.splice(pIdx, 1);
+            if (pList.length === 0) {
+              let closedFrac = r.fraction || 0.25;
+              let targetRow = null;
+              if (r.splitFrom) {
+                targetRow = waveLayout.rows.find(x => getRowPanes(x).includes(r.splitFrom));
+              }
+              if (!targetRow) {
+                targetRow = waveLayout.rows[i - 1] || waveLayout.rows[i + 1];
+              }
+              if (targetRow) {
+                targetRow.fraction = (targetRow.fraction || 0.3) + closedFrac;
+              }
+              waveLayout.rows.splice(i, 1);
             }
-            if (!targetRow) {
-              targetRow = waveLayout.rows[i - 1] || waveLayout.rows[i + 1];
-            }
-            if (targetRow) {
-              targetRow.fraction = (targetRow.fraction || 0.3) + closedFrac;
-            }
-            waveLayout.rows.splice(i, 1);
             break;
           }
         }
@@ -15237,7 +15194,6 @@
         state.phasorSameModule = !state.phasorSameModule;
         updateEmbeddedPhasorButtons();
         drawEmbeddedPhasor();
-        showCurveMovedToast(state.phasorSameModule ? "Fasores exibidos com mesmo módulo" : "Fasores com módulo proporcional");
       });
 
       function updateEmbeddedPhasorButtons() {
@@ -15758,7 +15714,6 @@
         state.phasorSequenceGroups = draftPhasorSequenceGroups;
         closePhasorSequenceModal();
         drawEmbeddedPhasor();
-        showCurveMovedToast("Grandezas de sequência salvas e recalculadas.");
       }
 
       // Listeners do modal de sequência
